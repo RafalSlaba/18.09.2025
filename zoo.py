@@ -15,7 +15,7 @@ class Cat(Animal):
     return "Miau!"
 =======
     return "Meow!"
->>>>>>> branch-A
+
   
 class Bird(Animal):
   def speak(self):

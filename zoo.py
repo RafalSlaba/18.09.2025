@@ -1,0 +1,19 @@
+class Animal:
+  def _init_(self, name):
+    self.name = name
+
+  def speak(self):
+    return "Some sound"
+
+class Dog(Animal):
+  def speak(self):
+    return "Woof!"
+
+class Cat(Animal):
+  def speak(self):
+    return "Meow!"
+
+if __name__ == "__main__":
+  animals = [Dog("Burek"), Cat("Mruczek")]
+  for a in animals:
+    print(f"{a.name}: {a.speak()}")

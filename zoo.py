@@ -11,24 +11,17 @@ class Dog(Animal):
 
 class Cat(Animal):
   def speak(self):
-<<<<<<< HEAD
-    return "Miau!"
-=======
-    return "Meow!"
 
+    return "Miau!"
   
 class Bird(Animal):
   def speak(self):
     return "Tweet!"
-<<<<<<< HEAD
   
 class Fish(Animal):
   def speak(self):
     return "Blub blub!"
-  
-=======
 
->>>>>>> branch-A
 if __name__ == "__main__":
   animals = [Dog("Burek"), Cat("Mruczek"), Bird("Tweety"), Fish("Blub")]
   for a in animals:
